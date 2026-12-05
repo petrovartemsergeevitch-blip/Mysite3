@@ -1,0 +1,98 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<div id="coins">
+  Монеты 0
+  </div>
+<div id="page1">
+
+  <h1>фортнайт мячики<br>
+  я гей я люблю мальчиков<br>
+  я похищаю творческих детей</h1>
+
+  <h2>скажи бигбыррр</h2>
+  <p>levpidor</p>
+
+  <p>привет я утопил маму<br>габена</p>
+
+  <img src="https://media.istockphoto.com/id/2210145969/ru/%D1%84%D0%BE%D1%82%D0%BE/%D0%B2%D0%B8%D0%B4-%D1%81%D0%B1%D0%BE%D0%BA%D1%83-%D0%BF%D0%BE%D0%B4-%D0%BD%D0%B8%D0%B7%D0%BA%D0%B8%D0%BC-%D1%83%D0%B3%D0%BB%D0%BE%D0%BC-%D0%BA%D1%80%D1%83%D0%BF%D0%BD%D1%8B%D0%BC-%D0%BF%D0%BB%D0%B0%D0%BD%D0%BE%D0%BC-%D0%BD%D0%B0-%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%BC-%D0%BC%D0%B8%D0%BB%D1%8B%D0%B9-%D0%B1%D0%BE%D0%B1%D1%80-%D0%B8%D0%B7-%D0%B2%D0%BE%D0%B4%D1%8B-%D0%B5%D1%81%D1%82-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE.jpg?s=612x612&w=is&k=20&c=bV5DJEh60_QwWzZp7RGl8gWD2Ueq9woiDMxpToOt5go=" alt="Бобр грызет бревно в воде" width="100%">
+
+  <button onclick="
+    document.getElementById('page1').hidden = true;
+    document.getElementById('page2').hidden = false;
+  ">Перейти</button>
+
+</div>
+
+<div id="page2" hidden>
+
+  <h1>ВТОРАЯ СТРАНИЦА</h1>
+  <p>Здесь будет твой новый сайт!</p>
+
+  <button id="back-button" onclick="
+    document.getElementById('page2').hidden = true;
+    document.getElementById('page1').hidden = false;
+  ">Назад</button>
+
+</div>
+<script>
+let coins = 0;
+</script>
+</body>
+</html><style>h1 {
+  color: blue;
+   border: 2px solid pink;
+ }
+ body {
+    background: #202040;
+}
+h2 {
+  color: orange;
+}
+h1{
+  font-size: 35px;
+  padding: 2px;
+  border-radius: 15px;
+}
+button {
+  color: purple;
+  background: red
+}
+button { 
+  border-radius: 15px;
+}
+button {
+  display: block;
+  margin: 20px auto;
+}
+button{
+  font-size: 50px;
+}
+#page2 h1 {
+  color: blue;
+}
+#back-button {
+  color: yellow;
+}
+#back-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  font-size: 12px;
+}</style><script>coins = 1000;
+if (coins >= 20) {
+alert("ты богат");
+} 
+else {
+  alert("ты нищий")
+}
+document.getElementById("coins").textContent = "Монеты: " + coins;
+function giveCoins(amount) {
+  coins = coins + amount;
+  }
+  document.getElementById("coins").textContent = "Монеты: " + coins;
+  giveCoins(500)</script>
